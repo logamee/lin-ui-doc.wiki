@@ -4,8 +4,8 @@
 
 - 服务器：https://doc.mini.talelin.com
 - Github Pages：https://talelin.github.io/lin-ui-doc
-- Gitee Pages（需手动更新）：https://talelin.github.io/lin-ui-doc/
-- Coding Pages：https://talelin.github.io/lin-ui-doc/
+- Gitee Pages（需手动更新）：https://juzi214032.gitee.io/lin-ui-doc
+- Coding Pages：http://u1u8ks.coding-pages.com
 
 ## 开发环境文档
 
