@@ -19,5 +19,5 @@
 | 木荣 | test/murong   | https://9xv800.coding-pages.com |
 | 句号 | test/juhao    | https://vw3yul.coding-pages.com |
 | 娜娜 | test/nana     | https://ydadtw.coding-pages.com |
-| 寸起 | test/cunqi    | https://ydadtw.coding-pages.com |
+| 寸起 | test/cunqi    | https://9xv800.coding-pages.com/ |
 | 洪晨 | test/hongchen | https://ydadtw.coding-pages.com |
