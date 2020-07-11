@@ -16,7 +16,7 @@
 | 成员 | 分支          | 链接                            |
 | ---- | ------------- | ------------------------------- |
 | 桔子 | test/juzi     | https://0h6aul.coding-pages.com |
-| 木荣 | test/murong   | https://9xv800.coding-pages.com |
+| 木荣 | test/murong   | https://vw4hl5.coding-pages.com |
 | 句号 | test/juhao    | https://vw3yul.coding-pages.com |
 | 娜娜 | test/nana     | https://ydadtw.coding-pages.com |
 | 寸起 | test/cunqi    | https://9xv800.coding-pages.com |
